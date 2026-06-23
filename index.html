@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ja" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>宗岡 康太</title>
+  <meta name="description" content="静岡大学 狩野研究室。機械忘却・機械論的解釈可能性。" />
+  <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" sizes="180x180" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="#" class="nav-logo">kmunaoka</a>
+    <button class="theme-toggle" id="theme-toggle" aria-label="テーマ切替">
+      <svg id="icon-light" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m8.66-13.66l-.71.71M4.05 19.95l-.71.71M21 12h-1M4 12H3m16.66 7.66l-.71-.71M4.05 4.05l-.71-.71M16 12a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
+      <svg id="icon-dark" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" style="display:none"><path stroke-linecap="round" stroke-linejoin="round" d="M21 12.79A9 9 0 1111.21 3a7 7 0 009.79 9.79z"/></svg>
+    </button>
+  </div>
+</nav>
+
+<main class="page">
+
+  <!-- ヘッダー -->
+  <div class="header reveal">
+    <h1 class="name">宗岡 康太</h1>
+    <p class="affiliation">静岡大学 情報学部 情報科学科 4年 ／ 狩野研究室 (行動情報学科)</p>
+    <p class="intro">
+      自然言語処理 (NLP)、とくに大規模言語モデルの忘却 (LLM Unlearning) や機械論的解釈可能性 (Mechanistic Interpretability) に興味があります。<br />
+    </p>
+    <div class="links">
+      <a href="https://github.com/Udon0729" target="_blank" rel="noopener">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+        GitHub
+      </a>
+      <a href="#" id="email-link">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+        kmunaoka [at] gmail.com
+      </a>
+    </div>
+  </div>
+
+  <!-- 興味 -->
+  <div class="section reveal">
+    <h2 class="section-title">interests</h2>
+    <ul class="interests">
+      <li>自然言語処理 (NLP) </li>
+      <li>LLM Unlearning</li>
+      <li>機械論的解釈可能性</li>
+      <li>拡散言語モデル</li>
+      <li>表現空間の構造解析</li>
+    </ul>
+  </div>
+
+  <!-- 研究 -->
+  <div class="section reveal">
+    <h2 class="section-title">research (まだまだ途上です)</h2>
+
+    <div class="item">
+      <p class="item-title">忘却応答による表現構造マッピング</p>
+      <p class="item-sub">Unlearning-Mapping</p>
+      <p class="item-desc">忘却操作に対するモデルの応答パターンを介入プローブとして使い、層ごとの特徴・概念ネットワークの可視化や多言語間の差異の分析に取り組んでいます。</p>
+    </div>
+
+    <div class="item">
+      <p class="item-title">拡散言語モデルの構造的可逆性</p>
+      <p class="item-sub">Unlearning-Bidirectual-Architecture</p>
+      <p class="item-desc">拡散言語モデルを忘却操作だけで自己回帰モデルに戻せるかという問いのもと、双方向参照経路の選択的除去や経路分解の実験を行っています。詳細は<a href="https://github.com/Udon0729/Unlearning-Bidirectual-Architecture" target="_blank" rel="noopener">GitHub</a>をご覧ください。</p>
+    </div>
+
+    <div class="item">
+      <p class="item-title">訓練不要の語彙合成</p>
+      <p class="item-sub">VocabSynth</p>
+      <p class="item-desc">(これはUnlearningではないですが) 追加学習なしで既存トークンの埋め込みから複合概念を表す仮想トークンを合成できないか試しています。詳細は<a href="https://github.com/Udon0729/VocabSynth" target="_blank" rel="noopener">GitHub</a>をご覧ください。</p>
+    </div>
+  </div>
+
+  <!-- プロジェクト -->
+  <div class="section reveal">
+    <h2 class="section-title">projects</h2>
+
+    <div class="item">
+      <p class="item-title">2026春季 国内大会 自然言語処理部門 (JSAI2026) (2026年 6月8日~12日)</p>
+      <p class="item-desc">人狼ゲームをLLM (エージェント) にプレイさせ、勝率や発話の人間らしさなどを競う大会に出場し、5人村・人手評価の部門で1位を受賞しました (チーム Oxymoron)。詳細については<a href="https://aiwolfdial.github.io/aiwolf-nlp/menu/aiwolfdial2026_springjp/schedule_participation/" target="_blank" rel="noopener">大会ページ</a>をご覧ください。</p>
+    </div>
+
+    <div class="item">
+      <p class="item-title">日本テレビ様との国会審議分析 (2026年 4月11日)</p>
+      <p class="item-desc">衆議院予算委員会の質疑応答をLLMで多軸評価し、回避表現の検出や政策領域の分類を行いました。分析結果は日本テレビ様の報道番組に提供しています。詳細については<a href="https://kanolab.net/#news" target="_blank" rel="noopener">研究室ページ</a>をご覧ください。</p>
+    </div>
+
+  <!-- つくったもの -->
+  <div class="section reveal">
+    <h2 class="section-title">tools</h2>
+
+    <div class="item">
+      <p class="item-title">学術PDF変換器</p>
+      <p class="item-sub">pdf2markdown-lite</p>
+      <p class="item-desc">学術論文PDFからマークダウンへの変換器。数式のLaTeX復元や表の再構築に対応しています。詳細は<a href="https://github.com/Udon0729/pdf2markdown-lite" target="_blank" rel="noopener">GitHub</a>をご覧ください。</p>
+    </div>
+
+    <div class="item">
+      <p class="item-title">先行研究調査時のハルシネーション抑制Skills、Hooks</p>
+      <p class="item-sub">prior-art-review</p>
+      <p class="item-desc">Coding Agentが研究提案や実験計画を出す前に、関連研究を一次資料まで遡って、必ず具体的な記載まで確認させるためのSkillsやHooksを公開しています。詳細は<a href="https://github.com/Udon0729/prior-art-review" target="_blank" rel="noopener">GitHub</a>をご覧ください。</p>
+    </div>
+  </div>
+
+  <!-- 資格など？ -->
+  <div class="section reveal">
+    <h2 class="section-title">certification</h2>
+    <div class="item">
+      <p class="item-title">応用情報技術者試験 (AP) (2022年春季 合格)</p>
+      <p class="item-desc">高校在学中に受験しました。なつかしいです。</p>
+    </div>
+  </div>
+</main>
+
+<script src="main.js"></script>
+</body>
+</html>
